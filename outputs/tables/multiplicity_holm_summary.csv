@@ -1,0 +1,8 @@
+test,p_raw,p_holm_family,reject_raw_0_05,reject_holm_0_05
+t-test: log_order_value (Prime vs Std),1.77354143334397e-08,5.32062430003191e-08,True,True
+t-test: CSAT (Prime vs Std),2.857921760857652e-61,1.428960880428826e-60,True,True
+Mann-Whitney U: delivery_days (Prime vs Std),0.0,0.0,True,True
+One-Way ANOVA: category on log_order_value,0.0,0.0,True,True
+One-Way ANOVA: region on log_order_value (null check),0.5359241042043461,0.5359241042043461,False,False
+Two-Way ANOVA: tier x category interaction,1.9045010219041257e-08,5.32062430003191e-08,True,True
+Two-Way ANOVA: tier main effect,8.479690922309044e-26,3.3918763689236176e-25,True,True

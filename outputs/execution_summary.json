@@ -1,0 +1,32 @@
+{
+  "project_root": "C:\\Users\\purus\\OneDrive\\Desktop\\pr-2",
+  "dataset_rows": 2400,
+  "dataset_columns": 17,
+  "missing_values": 0,
+  "unique_orders": 2400,
+  "unique_customers": 2400,
+  "plots_generated": [
+    "01_eda_distributions.png",
+    "02_normality_diagnostics.png",
+    "03_variance_and_boxplots.png",
+    "04_two_sample_comparisons.png",
+    "05_oneway_anova_category_vs_region.png",
+    "06_twoway_interaction_plot.png",
+    "07_anova_residual_diagnostics.png",
+    "08_tukey_hsd_forest_and_matrix.png",
+    "09_executive_kpi_summary.png"
+  ],
+  "plots_count": 9,
+  "notebook_execution": {
+    "notebook_path": "C:\\Users\\purus\\OneDrive\\Desktop\\pr-2\\notebooks\\advanced_statistical_analysis.ipynb",
+    "execution_engine": "jupyter_client + ipykernel (live Python 3 kernel)",
+    "total_cells": 26,
+    "code_cells": 13,
+    "executed_code_cells": 13,
+    "error_count": 0,
+    "errors": [],
+    "elapsed_seconds": 32.94
+  },
+  "type2_vs_type3_max_ss_diff": 2.7284841053187847e-12,
+  "total_elapsed_seconds": 51.18
+}
